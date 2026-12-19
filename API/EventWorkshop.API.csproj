@@ -1,13 +1,16 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup><GenerateDocumentationFile>true</GenerateDocumentationFile><NoWarn>$(NoWarn);1591</NoWarn></PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../ServiceDefaults/EventWorkshop.ServiceDefaults.csproj"/>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.11"/>
-    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16"/>
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16"/>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.11" PrivateAssets="all"/>
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.11"/>
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.11"/>
-    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1"/>
+    <ProjectReference Include="../ServiceDefaults/EventWorkshop.ServiceDefaults.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.11" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.11" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.11" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.11" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
   </ItemGroup>
 </Project>

@@ -1,4 +1,3 @@
-using System.Data;
 using EventWorkshop.API.Constants;
 using EventWorkshop.API.DTOs.Categories;
 using EventWorkshop.API.Models;
@@ -6,6 +5,8 @@ using EventWorkshop.API.Models.Entities;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Caching.Distributed;
+using System.Data;
 
 namespace EventWorkshop.API.Controllers;
 
@@ -13,6 +14,8 @@ namespace EventWorkshop.API.Controllers;
 [ApiController, Route("api/categories")]
 public class CategoriesController(WorkshopDb db) : ControllerBase
 {
+
+    private readonly IDistributedCache cache;
     /// <summary>Kategorileri listeler.</summary>
     /// <remarks>
     /// Anonim erişime açıktır. Kategoriler kimliğe göre artan sırada döner.
